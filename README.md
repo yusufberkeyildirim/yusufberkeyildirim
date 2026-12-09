@@ -23,27 +23,37 @@ Computer Engineering Student •  Full Stack Developer
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java" />
-</p>
+
+<a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" alt="Java" height="48"></a>
 
 ### 🌐 Frontend (Learning Path)
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" height="48"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" height="48"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48"></a>
+<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" alt="React" height="48"></a>
 
 ### ⚙️ Backend (Learning Path)
-<p>
-<img src="https://skillicons.dev/icons?i=spring,mysql" />
-</p>
+
+<a href="https://spring.io"><img src="https://skillicons.dev/icons?i=spring" alt="Spring" height="48"></a>
+<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="48"></a>
 
 ### 🔧 Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
-</p>
+
+<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="48"></a>
+<a href="https://github.com/KULLANICI_ADIN"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48"></a>
+<a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="48"></a>
+<a href="https://www.jetbrains.com/idea/"><img src="https://skillicons.dev/icons?i=idea" alt="IntelliJ IDEA" height="48"></a>
 
 ---
 
+
+---
+## 🚀 Projelerim
+
+- 📒 [**Hedef Defteri**](https://github.com/KULLANICI_ADIN/hedef-defteri) – Ders, spor ve kişisel hedefler için günlük plan uygulaması
+
+---
 ## 🎯 Goals
 
 - Build real-world Full Stack projects
@@ -57,17 +67,9 @@ Computer Engineering Student •  Full Stack Developer
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="www.linkedin.com/in/yusuf-berke-yıldırım">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-</p>
-<a href="https://medium.com/@iletisimyusufberkeyildirim">
-<img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-</p>
+<a href="https://www.linkedin.com/in/LINKEDIN_ADIN"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
 
----
+<a href="https://medium.com/@MEDIUM_ADIN"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 
 
 
