@@ -67,9 +67,9 @@ Computer Engineering Student •  Full Stack Developer
 
 ## 🌐 Connect With Me
 
-<a href="https://www.linkedin.com/in/LINKEDIN_ADIN"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
+<a href="https://www.linkedin.com/in/yusuf-berke-yıldırım/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
 
-<a href="https://medium.com/@MEDIUM_ADIN"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+<a href="https://medium.com/@iletisimyusufberkeyildirim"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 
 
 
