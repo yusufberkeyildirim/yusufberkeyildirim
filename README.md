@@ -47,7 +47,7 @@ Computer Engineering Student • Aspiring Full Stack Developer
 
 ## 🚀 Projects
 
-- 📒 [**Hedef Defteri**](https://github.com/yusufberkeyildirim/hedef-defteri) – A daily planner for study, workout and personal goals, built with HTML, CSS and JavaScript
+-  📒 [**Hedef Defteri**](https://github.com/yusufberkeyildirim/hedef-defteri) – A daily planner for study, workout and personal goals, built with HTML, CSS and JavaScript · [**Live Demo**](https://yusufberkeyildirim.github.io/hedef-defteri/)
 
 ---
 
