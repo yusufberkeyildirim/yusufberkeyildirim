@@ -1,69 +1,50 @@
-<h1 align="center">Hi there 👋, I'm Yusuf Berke Yıldırım</h1>
-
-<p align="center">
-Computer Engineering Student • Aspiring Full Stack Developer
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Yusuf Berke Yıldırım, Computer Engineering student">
+</picture>
 </p>
 
----
+I'm a Computer Engineering student in Türkiye. I learn by building things people can open and use: an interactive world history globe, a daily planner, and a Java music archive built with my classmates.
 
-## 👨‍💻 About Me
+**Looking for** a software engineering internship.
 
-🎓 I am a Computer Engineering student with a strong interest in Full Stack Development.
+[LinkedIn](https://www.linkedin.com/in/yusuf-berke-y%C4%B1ld%C4%B1r%C4%B1m/) · [Medium](https://medium.com/@iletisimyusufberkeyildirim)
 
-🔭 I improve my software development skills through personal projects and continuous learning.
+## Projects
 
-🌱 I am currently learning Java and expanding my knowledge of Spring Boot and React.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/"><img src="assets/evvel-zaman.jpg" width="100%" alt="Evvel Zaman: a globe with countries labelled in Turkish and a timeline above it"></a>
+      <h3>Evvel Zaman</h3>
+      <p>World history on a globe you can spin. Pick one of 11 dates from 500 BC to today, and the borders, names and country pages change with it. Battles play out step by step on the map.</p>
+      <p><b>TypeScript, WebGL, Canvas, Vite, Vitest</b><br>No UI framework. Content is in Turkish.</p>
+      <p><a href="https://yusufberkeyildirim.github.io/Evvel-Zaman/">Live demo</a> · <a href="https://github.com/yusufberkeyildirim/Evvel-Zaman">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yusufberkeyildirim.github.io/hedef-defteri/"><img src="assets/hedef-defteri.png" width="100%" alt="Hedef Defteri: a weekly calendar, an exam countdown and a daily progress bar"></a>
+      <h3>Hedef Defteri</h3>
+      <p>A daily planner I made because I struggled to plan my own studying. It has an exam planner, a focus timer and spaced review reminders.</p>
+      <p><b>JavaScript, HTML, CSS, PWA</b><br>No account needed, works offline. Interface is in Turkish.</p>
+      <p><a href="https://yusufberkeyildirim.github.io/hedef-defteri/">Live demo</a> · <a href="https://github.com/yusufberkeyildirim/hedef-defteri">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-💡 I enjoy solving problems, learning modern technologies, and turning ideas into real-world applications.
+### Team project: Music Archive
 
----
+A Java and Swing desktop app for our Data Structures course, built by four people without Java's ready-made collections. I wrote the **song request queue** as a linked FIFO queue, the **player logic** that decides what plays next, the request panel, and their JUnit 5 tests. [Code](https://github.com/ahmetyurtt/cengaverproject)
 
-## 🛠️ Tech Stack
+## Tech stack
 
-### 💻 Languages
+<table>
+  <tr><td><b>I build with</b></td><td><img src="https://skillicons.dev/icons?i=java,ts,js,html,css" height="40" alt="Java, TypeScript, JavaScript, HTML, CSS"></td></tr>
+  <tr><td><b>I'm learning</b></td><td><img src="https://skillicons.dev/icons?i=spring,react,mysql" height="40" alt="Spring Boot, React, MySQL"></td></tr>
+  <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea" height="40" alt="Git, GitHub, VS Code, IntelliJ IDEA"></td></tr>
+</table>
 
-<a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" alt="Java" height="48"></a>
+## What's next
 
-### 🌐 Frontend (Learning Path)
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" height="48"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" alt="CSS" height="48"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="48"></a>
-<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" alt="React" height="48"></a>
-
-### ⚙️ Backend (Learning Path)
-
-<a href="https://spring.io"><img src="https://skillicons.dev/icons?i=spring" alt="Spring" height="48"></a>
-<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="48"></a>
-
-### 🔧 Tools
-
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="48"></a>
-<a href="https://github.com/yusufberkeyildirim"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="48"></a>
-<a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="48"></a>
-<a href="https://www.jetbrains.com/idea/"><img src="https://skillicons.dev/icons?i=idea" alt="IntelliJ IDEA" height="48"></a>
-
----
-
-## 🚀 Projects
-
--  📒 [**Hedef Defteri**](https://github.com/yusufberkeyildirim/hedef-defteri) – A daily planner for study, workout and personal goals, built with HTML, CSS and JavaScript · [**Live Demo**](https://yusufberkeyildirim.github.io/hedef-defteri/)
-
----
-
-## 🎯 Goals
-
-- Build real-world Full Stack projects
-- Improve Backend and Frontend development skills
-- Learn Software Architecture and Design Principles
-- Contribute to open-source projects
-- Gain experience through internships
-- Build software that solves real-world problems
-
----
-
-## 🌐 Connect With Me
-
-<a href="https://www.linkedin.com/in/yusuf-berke-yıldırım/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
-
-<a href="https://medium.com/@iletisimyusufberkeyildirim"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+- Build a full stack project with Spring Boot, React and MySQL
+- Contribute to an open source project
