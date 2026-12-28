@@ -39,9 +39,24 @@ A Java and Swing desktop app for our Data Structures course, built by four peopl
 ## Tech stack
 
 <table>
-  <tr><td><b>I build with</b></td><td><img src="https://skillicons.dev/icons?i=java,ts,js,html,css" height="40" alt="Java, TypeScript, JavaScript, HTML, CSS"></td></tr>
-  <tr><td><b>I'm learning</b></td><td><img src="https://skillicons.dev/icons?i=spring,react,mysql" height="40" alt="Spring Boot, React, MySQL"></td></tr>
-  <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea" height="40" alt="Git, GitHub, VS Code, IntelliJ IDEA"></td></tr>
+  <tr><td><b>I build with</b></td><td>
+    <a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java"></a>
+    <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" title="TypeScript"></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript"></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" title="HTML"></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" title="CSS"></a>
+  </td></tr>
+  <tr><td><b>I'm learning</b></td><td>
+    <a href="https://spring.io/projects/spring-boot"><img src="https://skillicons.dev/icons?i=spring" height="40" alt="Spring Boot" title="Spring Boot"></a>
+    <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React"></a>
+    <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" title="MySQL"></a>
+  </td></tr>
+  <tr><td><b>Tools</b></td><td>
+    <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git"></a>
+    <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub"></a>
+    <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" title="VS Code"></a>
+    <a href="https://www.jetbrains.com/idea/"><img src="https://skillicons.dev/icons?i=idea" height="40" alt="IntelliJ IDEA" title="IntelliJ IDEA"></a>
+  </td></tr>
 </table>
 
 ## What's next
