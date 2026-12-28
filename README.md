@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I'm a Computer Engineering student in Türkiye. I learn by building things people can open and use: an interactive world history globe, a daily planner, and a Java music archive built with my classmates.
+I'm a Computer Engineering Student in Türkiye. I learn by building things people can open and use: an interactive world history globe, a daily planner, and a Java music archive built with my classmates.
 
 **Looking for** a software engineering internship.
 
