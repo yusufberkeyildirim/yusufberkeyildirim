@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Yusuf Berke Yıldırım, Computer Engineering student">
+  <img src="assets/banner-light.svg" width="100%" alt="Yusuf Berke Yıldırım, Computer Engineering Student">
 </picture>
 </p>
 
